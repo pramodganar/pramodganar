@@ -1,6 +1,6 @@
 # Pramod Ganar
 
-**Data Scientist (entry-level) · ML · GenAI / RAG**, coming from Business Intelligence
+**Data Scientist FDE · ML · GenAI / RAG**, coming from Business Intelligence
 
 I spent my first years in BI building Power BI dashboards, SQL pipelines and DAX models for business teams. Now I build machine learning models. The BI years taught me to start from the business question, to distrust a metric until I know how it was computed, and to put results in front of people who will actually use them. Every project below ships with a live demo for the same reason.
 
