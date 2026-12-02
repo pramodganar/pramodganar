@@ -1,24 +1,44 @@
+# Pramod Ganar
 
-<h1 align="center">Hi 👋, I'm pramod</h1>
-<h3 align="center">A passionate about Business Intelligence | Python | Data Visualization | Excel | Power BI | SQL | Data Modeling | DAX | ETL</h3>
-<img align="right" alt="Coding" width="400" src="https://i.pinimg.com/originals/fc/71/63/fc71635c7f1b09ed30413f59bb749582.gif">
+**Data Scientist (entry-level) · ML · GenAI / RAG**, coming from Business Intelligence
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=pramodganar&label=Profile%20views&color=0e75b6&style=flat" alt="pramodganar" /> </p>
+I spent my first years in BI building Power BI dashboards, SQL pipelines and DAX models for business teams. Now I build machine learning models. The BI years taught me to start from the business question, to distrust a metric until I know how it was computed, and to put results in front of people who will actually use them. Every project below ships with a live demo for the same reason.
 
-- 💬 Ask me about **Business Intelligence | Data Visualization | Excel | Python | SQL | Data Modeling | DAX | ETL Talks about #sql, #powerbi, #dataanalytics, #microsoftexcel, and #businessintelligence**
+**Open to entry-level Data Scientist / ML roles in India.**
 
-- 📫 How to reach me **pramodrganar@gmail.com**
+[LinkedIn](https://www.linkedin.com/in/pramodganar) · pramodrganar@gmail.com
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="http://www.linkedin.com/in/pramodganar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="http://www.linkedin.com/in/pramodganar" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> </p>
+## Featured projects
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=pramodganar&show_icons=true&locale=en&layout=compact" alt="pramodganar" /></p>
+### [Financial Fraud Detection](https://github.com/pramodganar/financial-fraud-detection) · [Live demo](https://financial-fraud-detection-xqmssgyqc8vs3wpviqwkqx.streamlit.app/)
+XGBoost classifier trained on 6.36M PaySim mobile-money transactions, where fraud is a tiny fraction of the data.
+- **PR-AUC 0.963, precision 0.998.** Only **8 false alarms in 1.36M** held-out transactions.
+- I picked PR-AUC over accuracy because the classes are so imbalanced that predicting "never fraud" already scores almost 100% accuracy.
+- Stack: Python, pandas, scikit-learn, XGBoost, Flask, Streamlit
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=pramodganar&show_icons=true&locale=en" alt="pramodganar" /></p>
+### [Pharma-GPT: RAG over the WHO/PPRI glossary](https://github.com/pramodganar/Pharma-GPT-RAG) · [Live demo](https://pharma-gpt-rag-dpstrt54vjs64peusbfvzm.streamlit.app/)
+Question-answering chatbot over the WHO/PPRI pharmaceutical pricing glossary. Every answer cites the term and page it came from, and the bot declines questions the glossary doesn't cover rather than making something up.
+- **hit@3 0.87** across the evaluation set (0.70 on paraphrased questions, the harder case, reported separately in the repo). Hybrid BM25 + dense retrieval raises **hit@1 from 0.70 to 0.77**.
+- **47 ms** retrieval latency.
+- Stack: LangChain, ChromaDB, sentence-transformers, rank-bm25, Gemini / Ollama, Streamlit, pytest
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pramodganar&" alt="pramodganar" /></p>
+### [PMSM Motor Temperature Prediction](https://github.com/pramodganar/pmsm-temperature-prediction) · [Live demo](https://pmsm-temperature-prediction-dmtwdmtp9stfq6kyg84vh8.streamlit.app/)
+Predicts the permanent-magnet temperature of a PMSM electric motor from voltage, current, speed and coolant readings. That temperature can't be measured reliably in a deployed motor.
+- **RMSE 10.8 °C on motor test runs the model never saw** (baseline 19.6 °C).
+- Used grouped cross-validation by run. Random splits would leak neighbouring time steps from the same run into the test set and overstate accuracy.
+- Served via a Flask REST API and a CLI as well as the Streamlit app.
+- Stack: scikit-learn (gradient boosting), pandas, Flask, Streamlit, pytest
+
+---
+
+## Skills
+
+| Area | Tools |
+|---|---|
+| Machine learning | scikit-learn, XGBoost, gradient boosting, imbalanced classification, cross-validation design |
+| GenAI / NLP | RAG, LangChain, ChromaDB, sentence-transformers, BM25 hybrid search, retrieval evaluation |
+| Data & analysis | Python, pandas, NumPy, SQL (SQL Server, MySQL, PostgreSQL), Excel |
+| Deployment | Streamlit, Flask APIs, Git, pytest |
+| BI | Power BI, DAX, data modelling, ETL, dashboard design |
