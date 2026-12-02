@@ -6,7 +6,7 @@ I spent my first years in BI building Power BI dashboards, SQL pipelines and DAX
 
 
 
-[LinkedIn](https://www.linkedin.com/in/pramodganar) · pramodrganar@gmail.com
+[LinkedIn](https://www.linkedin.com/in/pramodganar) · 	pramod.ganar.ai@gmail.com
 
 ---
 
